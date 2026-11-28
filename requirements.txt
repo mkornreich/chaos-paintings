@@ -1,0 +1,6 @@
+# Python 3.10 or later; tested with Python 3.14, numpy 2.3, scipy 1.18, matplotlib 3.10, Pillow 12.1
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+Pillow>=10.1
+pytest>=8.0
