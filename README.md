@@ -439,4 +439,11 @@ reproductions in `examples/*_src/` are public-domain scans from Wikimedia
 Commons: *The Starry Night* (Van Gogh, 1889; Museum of Modern Art, New York)
 and *Girl with a Pearl Earring* (Vermeer, c. 1665; Mauritshuis, The Hague).
 
-An archived release with a DOI, for citing this software, will be linked here.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24638140.svg)](https://doi.org/10.5281/zenodo.24638140)
+
+Version 1.0.0 is archived on Zenodo with DOI
+[10.5281/zenodo.24638140](https://doi.org/10.5281/zenodo.24638140). To cite
+this software, use the DOI of the version you used; the concept DOI
+[10.5281/zenodo.24638139](https://doi.org/10.5281/zenodo.24638139) always
+resolves to the latest version. GitHub's "Cite this repository" button gives
+a ready-made citation.
