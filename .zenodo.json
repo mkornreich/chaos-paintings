@@ -1,0 +1,9 @@
+{
+  "title": "Chaos in brushstrokes: Devaney chaos tests and generative art from painting brush maps",
+  "upload_type": "software",
+  "description": "<p>Tests whether the brushstrokes of a painting define a chaotic dynamical system, using all three conditions of Devaney's definition of chaos (sensitive dependence, topological transitivity and dense periodic points), and makes art from the same dynamics. Includes the analyses of Van Gogh's <em>The Starry Night</em> and Vermeer's <em>Girl with a Pearl Earring</em>, a 60-setting comparison, and a renderer for generative art.</p>",
+  "creators": [
+    {"name": "Kornreich, Menachem", "affiliation": "Adjudica Inc.", "orcid": "0000-0002-4047-9584"}
+  ],
+  "keywords": ["chaos", "Devaney's definition", "Lyapunov exponent", "brushstrokes", "Van Gogh", "generative art"]
+}

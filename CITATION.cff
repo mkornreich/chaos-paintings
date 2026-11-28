@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Chaos in brushstrokes: Devaney chaos tests and generative art from painting brush maps"
+abstract: >-
+  Tests whether the brushstrokes of a painting define a chaotic dynamical system, using all three
+  conditions of Devaney's definition of chaos (sensitive dependence, topological transitivity and
+  dense periodic points), and makes art from the same dynamics.
+authors:
+  - family-names: Kornreich
+    given-names: Menachem
+    affiliation: "Adjudica Inc."
+    orcid: "https://orcid.org/0000-0002-4047-9584"
+license: MIT
+repository-code: "https://github.com/mkornreich/chaos-paintings"
+version: 1.0.0
+date-released: 2026-11-28
+keywords:
+  - chaos
+  - Devaney's definition
+  - Lyapunov exponent
+  - brushstrokes
+  - Van Gogh
+  - generative art
